@@ -1,0 +1,9 @@
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+.~lock.*
+
+# outputs
+*.log
+*.out
